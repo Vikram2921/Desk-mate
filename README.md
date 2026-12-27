@@ -1,88 +1,99 @@
+<p align="center"><img src="images/icon.webp" width="96" alt=""></p>
+<h1 align="center">DeskMate</h1>
+<p align="center">Your desktop, put to work.</p>
+<p align="center"><a href="https://aura-web-weld-beta.vercel.app/apps/deskmate">Website</a> · <a href="https://github.com/Vikram2921/Desk-mate/releases/latest">Download</a> · <a href="https://github.com/Vikram2921/Desk-mate/releases">What is new</a> · <a href="https://aura-web-weld-beta.vercel.app/apps">All apps of the Aura family</a></p>
 
-# DeskMate
-![enter image description here](https://github.com/Vikram2921/Desk-mate/blob/4e217de3f810a11347f4f690bcb54aa86f2868ba/Screenshot%202026-05-17%20114412.png)
+<img src="images/desk-glass.webp" width="100%" alt="A Windows desktop with DeskMate: the day, an agenda, code projects, a chat, commits, local servers and habits as glass widgets">
 
-DeskMate is a customizable Windows desktop widget canvas built with Tauri, React, and TypeScript. It sits behind your normal windows as a desktop overlay and lets you build a personal dashboard with clocks, notes, system stats, shortcuts, folders, app launchers, timers, feeds, and more.
-
-DeskMate is designed for people who want their desktop to be useful without turning it into a heavy launcher or a browser tab.
-
-## Features
-
-- Desktop overlay window that stays behind normal apps
-- Drag, resize, and arrange widgets on a configurable grid
-- Multiple useful widgets, including:
-  - Clock, world clock, timer, Pomodoro
-  - CPU, RAM, disk, network, battery, Bluetooth, and task manager widgets
-  - Notes, todo list, calculator, converter, bookmarks, RSS reader
-  - Folder browser, gallery, app launcher, dock, shortcuts, and app folders
-  - Weather, stocks, calendar, translate, currency, Gmail, Google Photos, Jira, and custom code widgets
-- Per-widget settings and appearance customization
-- Import and export configuration backups
-- Optional launch at Windows startup
-- Priority startup support using Windows Task Scheduler
-- Local-first settings using persisted app storage
+DeskMate lays widgets out behind your windows: your day, your projects, your habits and a quick question to an AI. Close a window, and there they are.
 
 ## Download
 
-Go to the [Releases](../../releases) page and download the latest Windows installer.
+Get the newest installer from the [releases page](https://github.com/Vikram2921/Desk-mate/releases/latest):
 
-Recommended:
+- `DeskMate_*_x64-setup.exe`: the normal installer
+- `DeskMate_*_x64_en-US.msi`: if you prefer Windows Installer packages
 
-- `deskmate_*_x64-setup.exe` for the normal installer experience
-- `deskmate_*_x64_en-US.msi` if you prefer Windows Installer packages
+You need Windows 10 or 11, 64-bit. The WebView2 Runtime is usually there already; the installer adds it if it is missing.
 
-After installation, open DeskMate from the Start menu. If Windows SmartScreen appears for an unsigned community build, choose **More info** and then **Run anyway** only if you downloaded the installer from this repository's official release page.
+The installer is not signed yet, so Windows may show a SmartScreen message. Choose **More info** and **Run anyway** only if you downloaded it from the releases page above.
 
-## System Requirements
+## Start
 
-- Windows 10 or Windows 11
-- 64-bit system recommended
-- WebView2 Runtime, usually already installed on modern Windows
+1. Install DeskMate and open it from the Start menu.
+2. Right-click the desktop and add a widget.
+3. Choose **Edit layout** to move and resize widgets on the grid.
+4. Open the settings for the look, spaces, screensaver, accounts, AI, Aura and backups.
 
-## Quick Start
+## What it can do
 
-1. Install DeskMate from the latest GitHub release.
-2. Launch DeskMate.
-3. Right-click the desktop canvas to add widgets.
-4. Use edit mode to move and resize widgets.
-5. Open settings to customize appearance, grid layout, AI providers, data backup, and startup behavior.
+### Your day
+
+<p><img src="images/widget-home.webp" width="270" alt="Smart Desktop with the weather, the next task and the hours of the day"> <img src="images/widget-agenda.webp" width="270" alt="The agenda with the tasks of today"></p>
+
+- **Smart Desktop**: the sky outside, what comes next and the hours ahead
+- **Agenda**: tasks for today and the days ahead, with reminders
+- **Habit tracker**: daily habits with streaks and a map of your year
+- **Remaining Days**: days left in the month, the year or until a date you choose
+- **Mail**: your Gmail or Outlook messages
+
+### Think and find
+
+<p><img src="images/widget-ask.webp" width="270" alt="AI quick ask with a question about Git and the answer"> <img src="images/widget-mindspace.webp" width="270" alt="MindSpace with a flight, an invoice, a note and a piece of code"></p>
+
+- **AI quick ask**: ask ChatGPT or Claude from your desktop
+- **MindSpace**: drop notes, links, tickets, invoices and files; they are read, sorted and linked
+- **Search**: apps, thoughts, tasks, bookmarks and more with Alt+K
+- **Recorder**: voice notes from your microphone
+
+### For developers
+
+<p><img src="images/widget-servers.webp" width="270" alt="Local servers with their ports, programs and projects"> <img src="images/widget-projects.webp" width="270" alt="Dev projects with branches and changed files"> <img src="images/widget-git.webp" width="270" alt="The newest commits of a repository"></p>
+
+- **Local servers**: the ports in use on your computer, with a button to stop them
+- **Dev projects**: your code folders with their branch and unsaved changes
+- **Git**: commits, pull requests, issues and files on GitHub
+- **Custom Code**: your own widget, made with HTML and CSS
+
+### Close at hand
+
+Apps, App Folder, Folder, Shortcut, Bookmarks and Bluetooth.
+
+## Looks
+
+Every widget shares one design, in dark, light or glass. The glass shows your wallpaper and matches the Aura Dock. You can also change the colour, corners and text of a single widget.
+
+<p><img src="images/desk-dark.webp" width="49%" alt="The desktop with dark widgets"> <img src="images/desk-light.webp" width="49%" alt="The desktop with light widgets"></p>
+
+The screensaver opens on your own wallpaper, your pictures or a painted scene, with the clock, the weather and even your widgets.
+
+<img src="images/screensaver.webp" width="100%" alt="The screensaver with a large clock over mountains and a lake">
+
+## Together with Aura
+
+[Aura](https://aura-web-weld-beta.vercel.app) is a companion for Windows that lives at the top of your screen. DeskMate works without it. When both are on the same PC, DeskMate offers to link them, and your widgets show your tasks, reminders, events, notes, memories and timers from Aura. DeskMate only reads from Aura, and you choose what each widget may show.
+
+<img src="images/page-aura.webp" width="70%" alt="The Aura page in the settings, with a switch for each kind of data">
+
+## Using the AI
+
+DeskMate asks for no API key. It uses ChatGPT through Codex or Claude through Claude Code, when one of them is installed and signed in on your computer. Without them, everything else still works. **Settings, AI** shows what is connected.
 
 ## Privacy
 
-DeskMate stores its settings locally on your machine. Some widgets or integrations may contact external services when you configure them, such as weather, AI providers, Gmail, Google Photos, Jira, RSS feeds, translation, currency, or stocks.
+- Your widgets, tasks, habits and settings are saved on your own computer.
+- What you ask the AI goes to the ChatGPT or Claude you signed in to.
+- Weather, Gmail, Outlook and GitHub are contacted only when you use or connect them.
+- A backup can contain the access tokens of connected accounts. Keep it private and do not share it.
 
-API keys and provider settings should be treated as private. Do not commit personal configuration exports that contain secrets.
+## Start with Windows
+
+You can let DeskMate start with Windows in the settings. It then adds an entry to the Windows Task Scheduler, and removes it when you turn this off.
 
 ## Uninstall
 
-Use Windows Settings:
-
-```text
-Settings > Apps > Installed apps > DeskMate > Uninstall
-```
-
-If you enabled launch at startup, DeskMate removes its startup task when the setting is turned off. Uninstalling the app should also remove normal application files created by the installer.
+Open **Settings > Apps > Installed apps > DeskMate > Uninstall** in Windows.
 
 ## License
 
-MIT License
-
-Copyright (c) 2026 Nobodyknow
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+MIT. See [LICENSE](LICENSE).
